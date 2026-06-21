@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FAFAF7" />
+  <rect width="14" height="630" fill="#27457A" />
+  <text x="92" y="168" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="25" font-weight="500"
+    letter-spacing="3" fill="#27457A">UBIQUITOUS AI LAB · UNIST</text>
+  <text x="86" y="328" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="120" font-weight="700"
+    letter-spacing="-3" fill="#1A1A18">Taehwan Park</text>
+  <text x="92" y="402" font-family="Arial, 'DejaVu Sans', sans-serif" font-size="36"
+    fill="#5C5C55">Undergraduate researcher, working on efficient AI</text>
+  <text x="92" y="556" font-family="'DejaVu Sans Mono', monospace" font-size="26"
+    fill="#5C5C55">Efficient inference   ·   Personalized AI   ·   GUI agents</text>
+</svg>
